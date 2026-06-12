@@ -15,6 +15,8 @@ html {
     align-items: center;
     padding: 20px;
     background-color: #111;
+    background: rgba(17, 17, 17, 0.6);
+    backdrop-filter: blur(10px);
     color: white;
     position: sticky;
     top: 0;
@@ -122,6 +124,8 @@ body {
     animation: gradientBG 12s ease infinite;
     min-height: 100vh;
     color: white;
+    position: relative;
+    z-index: 1;
 }
 
 @keyframes gradientBG {
@@ -134,4 +138,14 @@ body {
     100% {
         background-position: 0% 50%;
     }
+}
+
+#particles {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0; /* push behind to the back of the screen */
+    pointer-events: none;
 }
