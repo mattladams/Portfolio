@@ -1,7 +1,43 @@
-const menu = document.querySelector('#mobile-menu');
-const menuLinks = document.querySelector('.navbar__menu');
+document.addEventListener("DOMContentLoaded", () => {
 
-menu.addEventListener('click', function() {
-    menu.classList.toggle('is-active');
-    menuLinks.classList.toggle('active');
-})
+    const texts = [
+        "Computer Science Student",
+        "Software Developer",
+        "Problem Solver",
+        "Backend Enthusiast"
+    ];
+
+    let index = 0;
+    let charIndex = 0;
+    let isDeleting = false;
+
+    const typingElement = document.getElementById("typing");
+
+    function type() {
+        const currentText = texts[index];
+
+        if (isDeleting) {
+            charIndex--;
+        } else {
+            charIndex++;
+        }
+
+        typingElement.textContent = currentText.substring(0, charIndex);
+
+        let speed = isDeleting ? 60 : 100;
+
+        if (!isDeleting && charIndex === currentText.length) {
+            speed = 1500;
+            isDeleting = true;
+        } 
+        else if (isDeleting && charIndex === 0) {
+            isDeleting = false;
+            index = (index + 1) % texts.length;
+            speed = 300;
+        }
+
+        setTimeout(type, speed);
+    }
+
+    type();
+});
