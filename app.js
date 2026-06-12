@@ -1,10 +1,17 @@
-document.addEventListener("DOMContentLoaded", () => {
+document.body.classList.add("theme1");
 
+document.addEventListener("DOMContentLoaded", () => {
+    const themes = [
+        "theme1",
+        "theme2",
+        "theme3",
+        "theme4"
+    ]
     const texts = [
         "Computer Science Student",
         "Software Developer",
-        "Problem Solver",
-        "Backend Enthusiast"
+        "Building Scalable Systems",
+        "Turning Ideas into Software"
     ];
 
     let index = 0;
@@ -33,6 +40,7 @@ document.addEventListener("DOMContentLoaded", () => {
         else if (isDeleting && charIndex === 0) {
             isDeleting = false;
             index = (index + 1) % texts.length;
+            document.body.className = themes[index];
             speed = 300;
         }
 
