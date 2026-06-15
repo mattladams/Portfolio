@@ -20,6 +20,7 @@ html {
     color: white;
     position: sticky;
     top: 0;
+    z-index: 1;
 }
 
 .nav-links {
@@ -45,6 +46,7 @@ html {
     align-items: center;
     text-align: center;
     padding: 20px;
+    z-index: 1;
 }
 
 .home h1 {
@@ -53,7 +55,7 @@ html {
 
 .home p {
     margin-top: 10px;
-    color: #555;
+    color: #aaa;
 }
 
 .buttons {
@@ -120,24 +122,6 @@ html {
 
 body {
     background: linear-gradient(-45deg, #0f0f0f, #1a1a2e, #16213e, #0f0f0f);
-    background-size: 400%, 400%;
-    animation: gradientBG 12s ease infinite;
-    min-height: 100vh;
-    color: white;
-    position: relative;
-    z-index: 1;
-}
-
-@keyframes gradientBG {
-    0% {
-        background-position: 0% 50%;
-    }
-    50% {
-        background-position: 100% 50%;
-    }
-    100% {
-        background-position: 0% 50%;
-    }
 }
 
 #particles {
