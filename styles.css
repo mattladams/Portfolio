@@ -14,24 +14,39 @@ html {
     justify-content: space-between;
     align-items: center;
     padding: 20px;
-    background-color: #111;
-    background: rgba(17, 17, 17, 0.6);
+    background: transparent;
     backdrop-filter: blur(10px);
-    color: white;
-    position: sticky;
+    position: fixed;
     top: 0;
-    z-index: 1;
+    left: 0;
+    right: 0;
+    z-index: 10;
+}
+
+.navbar.scrolled {
+    background: rgba(17, 17, 17, 0.8);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.4);
+}
+
+.navbar.scrolled .logo {
+    color: #00bcd4;
+}
+
+.nav-links a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.navbar.scrolled .nav-links a {
+    color: #00bcd4;
 }
 
 .nav-links {
     list-style: none;
     display: flex;
     gap: 20px;
-}
-
-.nav-links a {
-    color: white;
-    text-decoration: none;
 }
 
 .nav-links a:hover {
@@ -45,6 +60,7 @@ html {
     justify-content: center;
     align-items: center;
     text-align: center;
+    padding-top: 60px;
     padding: 20px;
     z-index: 1;
     background: linear-gradient(135deg, #0f0f0f, #1a1a2e);
@@ -129,6 +145,15 @@ html {
 .section h2 {
     font-size: 2rem;
     margin-bottom: 20px;
+}
+
+.section p {
+    color: #aaa;
+    text-align: left;
+    text-indent: 40px;
+    line-height: 1.8;
+    padding-left: 180px;
+    padding-right: 180px;
 }
 
 .projects-grid {

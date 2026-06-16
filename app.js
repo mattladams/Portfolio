@@ -42,7 +42,6 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 const canvas = document.getElementById("particles");
-console.log(canvas);
 const ctx = canvas.getContext("2d");
 
 canvas.width = window.innerWidth;
@@ -102,4 +101,13 @@ window.addEventListener("resize", () => {
     canvas.width = window.innerWidth;
     canvas.height = window.innerHeight;
     init();
+})
+
+window.addEventListener("scroll", () => {
+    const navbar = document.querySelector(".navbar");
+    if (window.scrollY > 80) {
+        navbar.classList.add("scrolled");
+    } else {
+        navbar.classList.remove("scrolled");
+    }
 })
