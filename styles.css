@@ -7,6 +7,7 @@
 
 html {
     scroll-behavior: smooth;
+    overscroll-behavior-y: none;
 }
 
 .navbar {
@@ -53,6 +54,10 @@ html {
     color: #00bcd4;
 }
 
+.navbar .logo {
+    color: rgba(255, 255, 255, 0.7);
+}
+
 .home {
     height: 90vh;
     display: flex;
@@ -67,6 +72,7 @@ html {
 }
 
 .home h1 {
+    color: #7c3aed;
     font-size: 3rem;
 }
 
