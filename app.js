@@ -6,6 +6,8 @@ document.addEventListener("DOMContentLoaded", () => {
         "Turning Ideas into Software"
     ];
 
+    const headerText = "Hi, I'm Matthew Adams"
+
     let index = 0;
     let charIndex = 0;
     let isDeleting = false;
