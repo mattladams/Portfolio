@@ -1,5 +1,7 @@
 # 💼 Personal Portfolio
-A modern, responsive personal portfolio website built to showcase my projects, technical skills, and experience as a Computer Science student. This portfolio servers as a central hub for my software development work and demonstrates my front-end development skills using HTML, CSS, and JavaScript.
+A modern, responsive personal portfolio website built to showcase my projects, technical skills, and experience as a Computer Science student. 
+
+This portfolio servers as a central hub for my software development work and demonstrates my front-end development skills using HTML, CSS, and JavaScript.
 
 ## Live Demo
 Website: TODO
