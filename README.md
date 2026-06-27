@@ -1,13 +1,13 @@
 # 💼 Personal Portfolio
 A modern, responsive personal portfolio website built to showcase my projects, technical skills, and experience as a Computer Science student. This portfolio servers as a central hub for my software development work and demonstrates my front-end development skills using HTML, CSS, and JavaScript.
 
-# Live Demo
+## Live Demo
 Website: TODO
 
-# About
+## About
 This portfolio was designed and developed from scratch as part of my journey into web developement. The goal was to create a clean, responsive, and interactive website that highlights my projects while providing a professional online presence.
 
-# Features
+## Features
 - Responsive design for desktop and mobile
 - Interactive navigation
 - Smooth scrolling
@@ -17,12 +17,12 @@ This portfolio was designed and developed from scratch as part of my journey int
 - Contact section
 - Modern, clean interface
 
-# Technologies Used
+## Technologies Used
 - HTML
 - CSS
 - JavaScript
 
-# Future Improvements
+## Future Improvements
 - Rebuild the portfolio using React
 - Add a Node.js backend for contact form handling
 - Add dark/light mode toggle
@@ -31,8 +31,8 @@ This portfolio was designed and developed from scratch as part of my journey int
 - Integrate a blog section
 - Add animations using Framer Motion
 
-# Contact
+## Contact
 - If you'd like to connect, feel free to reach out through the portfolio website or GitHub.
 
-# License
+## License
 This project is open source and available under MIT License.
