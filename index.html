@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>matthewadams</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles/styles.css">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -79,10 +79,26 @@
 
     <!-- Contact -->
     <section id="contact" class="section">
-        <h1>Contact</h1>
-        <p>...</p>
+        <h1>Contact Me</h1>
+        <form action="https://formspree.io/f/xrewkqbo" method="POST">
+            <input type="text" name="_gotcha" style="display: none;">
+
+            <label for="name">Name
+                <input id="name" type="text" name="name" placeholder="Your Name" required>
+            </label>
+
+            <label for="email">Email
+                <input id="email" type="email" name="email" placeholder="Your Email" required>
+            </label>
+
+            <label for="message">Message
+                <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+            </label>
+            
+            <button type="submit">Send Message</button>
+        </form>
     </section>
 
-    <script src="app.js"></script>
+    <script src="scripts/app.js"></script>
 </body>
 </html>
