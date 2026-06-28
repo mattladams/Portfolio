@@ -45,6 +45,12 @@ function initParticles() {
     const canvas = document.getElementById("particles");
     const ctx = canvas.getContext("2d");
 
+    // set the canvas size when particles are first init, this fixes
+    // bug where particles are oversized at first webpage loading and having to resize the
+    // webpage to fix size of particles
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+
     let particlesArray = [];
 
     class Particle {
