@@ -120,8 +120,52 @@ function initNavbar() {
     });
 }
 
+function initContact() {
+    const form = document.querySelector("#contact form");
+    const email = document.getElementById("email");
+    const message = document.getElementById("message");
+    const honeypot = document.querySelector('input[name="_gotcha"]');
+
+    if (!form) return;
+
+    // Reset the form on page load
+    window.addEventListener("pageshow", () => {
+        form.reset();
+    });
+
+    let lastSubmitTime = 0;
+    
+    form.addEventListener("submit", (e) => {
+        // Honeypot check
+        if (honeypot.value !== "") {
+            e.preventDefault();
+            return;
+        }
+
+        // Message Length
+        if (message.value.trim().length < 10) {
+            e.preventDefault();
+            alert("Message too short");
+            return;
+        }
+
+        // Rate limiting
+        const now = Date.now();
+
+        if (now - lastSubmitTime < 5000) {
+            e.preventDefault();
+            alert("Please wait before sending another message.");
+            return;
+        }
+
+        lastSubmitTime = now;
+    });
+
+}
+
 document.addEventListener("DOMContentLoaded", () => {
     initTyping();
     initParticles();
     initNavbar();
+    initContact();
 });
