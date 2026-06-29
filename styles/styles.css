@@ -58,6 +58,21 @@ html {
     color: rgba(255, 255, 255, 0.7);
 }
 
+/* test for text color */
+h1 {
+    color: #a78bfa;
+}
+h2, h3 {
+    color: #e6e6ff;
+}
+
+p {
+    color: #b5b5c9;
+}
+
+.muted {
+    color: rgba(255, 255, 255, 0.6);
+}
 .home {
     height: 100vh;
     display: flex;
@@ -72,13 +87,13 @@ html {
 }
 
 .home h1 {
-    color: #7c3aed;
+    /*color: #a78bfa;*/
     font-size: 3rem;
 }
 
 .home p {
     margin-top: 10px;
-    color: #aaa;
+    /*color: #aaa;*/
 }
 
 .home::after {
@@ -93,6 +108,11 @@ html {
 
 #about {
     background: linear-gradient(135deg, #1a1a2e, #16213e);
+}
+
+#about p {
+    margin-left: 120px;
+    margin-right: 120px;
 }
 
 #about::after {
@@ -119,9 +139,6 @@ html {
     background: linear-gradient(to bottom, transparent, #0d1117);
 }
 
-#contact {
-    background: linear-gradient(135deg, #0d1117, #0f0f0f);
-}
 
 .buttons {
     margin-top: 20px;
@@ -154,7 +171,7 @@ html {
 }
 
 .section p {
-    color: #aaa;
+    /*color: #aaa;*/
     text-align: left;
     text-indent: 40px;
     line-height: 1.8;
@@ -210,23 +227,40 @@ html {
 }
 
 #contact {
+    background: linear-gradient(135deg, #0d1117, #0f0f0f);
     padding: 60px 20px;
     text-align: center;
 }
 
 #contact form {
-    max-width: 500px;
+    max-width: 800px;
     margin: auto;
     display: flex;
     flex-direction: column;
-    gap: 15px;
+    gap: 20px;
 }
 
-#contact input, #contact textarea {
+#contact label {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 6px;
+}
+
+#contact input {
     padding: 12px;
-    border: 1px solid #ccc;
-    border-radius: 8px;
-    font-size: 16px;
+}
+
+#contact input,
+#contact textarea,
+#contact button {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#contact textarea {
+    min-height: 160px;
+    resize: none;
 }
 
 #contact button {
