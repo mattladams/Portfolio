@@ -1,41 +1,24 @@
 function initTyping() {
-    const texts = [
-        "Computer Science Student",
-        "Software Developer",
-        "Building Scalable Systems",
-        "Turning Ideas into Software"
-    ];
-
-    let index = 0;
-    let charIndex = 0;
-    let isDeleting = false;
-
     const typingElement = document.getElementById("typing");
+    const currentText = 'pnpm dev';
+
+    let charIndex = 0;
 
     function type() {
-        const currentText = texts[index];
-    
-        if (isDeleting) {
-            charIndex--;
-        } else {
-            charIndex++;
-        }
+        charIndex++;
     
         typingElement.textContent = currentText.substring(0, charIndex);
-    
-        let speed = isDeleting ? 60 : 100;
-    
-        if (!isDeleting && charIndex === currentText.length) {
-            speed = 1500;
-            isDeleting = true;
-        } 
-        else if (isDeleting && charIndex === 0) {
-            isDeleting = false;
-            index = (index + 1) % texts.length;
-            speed = 300;
+
+        if (charIndex === 4) {
+            setTimeout(type, 1000);
+            return;
         }
-    
-        setTimeout(type, speed);
+
+        if (charIndex === currentText.length) {
+            return;
+        }
+
+        setTimeout(type, 100);
     }
     
     type();
@@ -120,7 +103,7 @@ function initNavbar() {
     });
 }
 
-function initContact() {
+ export function initContact() {
     const form = document.querySelector("#contact form");
     const email = document.getElementById("email");
     const message = document.getElementById("message");
@@ -169,3 +152,5 @@ document.addEventListener("DOMContentLoaded", () => {
     initNavbar();
     initContact();
 });
+
+export { initParticles, initTyping };
