@@ -13,49 +13,77 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap">
 
 </head>
-
+<!-- <canvas id="particles"></canvas> -->
 <body>
     <header>
-        <nav class="navbar fixed-top d-flex justify-content-center align-items-start p-3">
-            <div class="dropdown nav-dropdown">
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <a class="navbar-brand" href="#home">matthew_adams</a>
+
+                <!-- Mobile Toggle -->
                 <button
-                    class="btn btn-primary dropdown-toggle"
+                    class="navbar-toggler"
                     type="button"
-                    data-bs-toggle="dropdown"
-                    aria-expanded="false">
-                    <i class="bi bi-list"></i>
-                    <span>mattladams</span>
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav"
+                    aria-controls="navbarNav"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
                 </button>
 
-                <ul class="dropdown-menu">
-                    <li><a class="dropdown-item" href="#home">// home</a></li>
-                    <li><a class="dropdown-item" href="#about">// about</a></li>
-                    <li><a class="dropdown-item" href="#projects">// projects</a></li>
-                    <li><a class="dropdown-item" href="#contact">// contact</a></li>
-                </ul>
+                <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#home">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">About</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#projects">Projects</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact</a></li>
+                    </ul>
+                </div>
             </div>
         </nav>
     </header>
-    <canvas id="particles"></canvas>
+    <main>
+        <!-- HERO -->
+        <section id="home" class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <p class="hero-subtitle">Computer Science Student</p>
+                    <h1>
+                        Building software<br>
+                        with purpose.
+                    </h1>
 
-    <!-- HERO -->
-    <section id="home" class="home">
-        <h1 class="display-1 fw-bolder">Aspiring Software Developer</h1>
-        <p class="typing-text">
-            <span id="typing"></span><span class="cursor">|</span>
-        </p>
+                    <p class="hero-description">
+                        I'm a computer science student interested in software development, backend systems, and building practical solutions.
+                    </p>
 
-        <div class="buttons">
-            <a href="#projects" class="btn">View Projects</a>
-            <a href="#contact" class="btn secondary">Contact Me</a>
-        </div>
-    </section>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#contact" class="btn btn-outline-light">Get in Touch</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
 
     <!-- ABOUT -->
-    <section id="about" class="section">
+    <section id="about" class="section min-vh-100">
         <h1>About Me</h1>
         <p>
-                I'm a Computer Science student at the University of Alberta with a passion for building
+                I'm a software developing student at the Northern Alberta Institute of Technology (NAIT) with a passion for building
             software that is both reliable and user-focused. After beginning my university journey in Organic Chemistry,
             I discovered that software development was where I found the most enjoyment and challenge, leading me to
             pursue computer science.
@@ -76,12 +104,12 @@
     </section>
 
     <!-- PROJECTS -->
-    <section id="projects" class="section">
+    <section id="projects" class="section min-vh-100">
         <h1>Projects</h1>
-        <div class="projects-grid">
+        <div class="col-12 col-md-6 col-lg-4">
 
-            <div class="card">
-                <h3>Portfolio Website</h3>
+            <div class="card-shadow-sm">
+                <h3 class="card-header">Portfolio Website</h3>
                 <p>HTML, CSS & JavaScript</p>
             </div>
             <div class="card">
@@ -92,7 +120,7 @@
     </section>
 
     <!-- Contact -->
-    <section id="contact" class="section">
+    <section id="contact" class="section min-vh-100">
         <h1>Contact Me</h1>
         <form action="https://formspree.io/f/xrewkqbo" method="POST">
 
@@ -116,6 +144,7 @@
     </section>
 
     <script type="module" src="./js/main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 <footer>
 </footer>
