@@ -176,42 +176,67 @@
                 </div>
             </div>
         </div>
-        <h1>Projects</h1>
-        <div class="col-12 col-md-6 col-lg-4">
-
-            <div class="card-shadow-sm">
-                <h3 class="card-header">Portfolio Website</h3>
-                <p>HTML, CSS & JavaScript</p>
-            </div>
-            <div class="card">
-                <h3>Events Lottery</h3>
-                <p>Java</p>
-            </div>
-        </div>
     </section>
 
     <!-- Contact -->
-    <section id="contact" class="section min-vh-100">
-        <h1>Contact Me</h1>
-        <form action="https://formspree.io/f/xrewkqbo" method="POST">
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-content">
+                <p class="section-subtitle">What's next?</p>
+                <h2>Let's Connect</h2>
 
-            <!-- Formspree's built-in system to catch bots -->
-            <input type="text" name="_gotcha" style="display: none;">
+                <p>
+                    I'm always interested in connecting with others,
+                    discussing software development, and exploring new opportunities.
+                </p>
+            </div>
 
-            <label for="name">Name
-                <input id="name" type="text" name="name" placeholder="Your Name" required>
-            </label>
+            <form
+                class="contact-form"
+                action="https://formspree.io/f/xrewkqbo"
+                method="POST">
+                
+                <!-- Formspree spam protection -->
+                <input type="text" name="_gotcha" class="visually-hidden" tabindex="-1" autocomplete="off">
 
-            <label for="email">Email
-                <input id="email" type="email" name="email" placeholder="Your Email" required>
-            </label>
+                <div class="mb-3">
+                    <label for="name" class="form-label">Name</label>
+                    <input
+                        id="name"
+                        type="text"
+                        name="name"
+                        class="form-control"
+                        placeholder="Your name"
+                        required
+                        >
+                </div>
 
-            <label for="message">Message
-                <textarea id="message" name="message" placeholder="Your Message" required></textarea>
-            </label>
-            
-            <button type="submit">Send Message</button>
-        </form>
+                <div class="mb-3">
+                    <label for="email" class="form-label">Email</label>
+                    <input
+                        id="email"
+                        type="email"
+                        name="email"
+                        class="form-control"
+                        placeholder="Your email"
+                        required
+                        >
+                </div>
+
+                <div class="mb-3">
+                    <label for="message" class="form-label">Message</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        class="form-control"
+                        rows="5"
+                        placeholder="Your message..."
+                        required
+                        ></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
     </section>
 
     <script type="module" src="./js/main.js"></script>
