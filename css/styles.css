@@ -232,14 +232,14 @@ button {
     min-height: 5rem;
 }
 
-.projects-technologies {
+.project-technologies {
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem;
     margin: 1.5rem 0;
 }
 
-.projects-technologies span {
+.project-technologies span {
     background-color: var(--bg-elevated);
     color: var(--text-secondary);
     font-size: 0.8rem;
