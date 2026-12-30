@@ -164,6 +164,7 @@ button {
 /* About Me Section */
 .about-section {
     padding: 7rem 0;
+    overflow-x: clip;
 }
 
 .section-subtitle {
@@ -183,6 +184,15 @@ button {
     max-width: 43.75rem;
     font-size: 1.05rem;
     line-height: 1.8;
+}
+
+.reveal-hidden {
+    opacity: 0;
+    transform: translateX(5rem);
+}
+
+.reveal {
+    transition: opacity 0.7s ease, transform 0.7s ease;
 }
 
 /* Projects Section */
@@ -258,6 +268,9 @@ button {
 }
 
 /* Contact Section */
+.contact-section {
+    padding-bottom: 4rem;
+}
 .contact-form {
     max-width: 40.625rem;
     margin: 3rem auto 0;
@@ -297,4 +310,64 @@ button {
     padding: 0.75rem 1.5rem;
     border-radius: var(--radius-md);
     font-weight: 500;
+    background-color: var(--accent-primary);
+    border-color: var(--accent-primary);
+    color: var(--bg-primary);
+}
+
+.contact-form .btn-primary:hover {
+    background-color: var(--accent-hover);
+    border-color: var(--accent-hover);
+}
+
+/* Footer */
+.site-footer {
+    padding: 2rem 0;
+    border-top: 0.0625rem solid var(--border-subtle);
+    background-color: var(--bg-primary);
+}
+
+.footer-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.footer-brand {
+    color: var(--text-primary);
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: -0.03rem;
+}
+
+.footer-brand:hover {
+    color: var(--accent-primary);
+}
+
+.footer-links {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.footer-links a {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    transition: color var(--transition-fast);
+}
+
+.footer-links a:hover {
+    color: var(--accent-primary);
+}
+
+.footer-copyright {
+    flex-basis: 100%;
+    margin: 0;
+    padding-top: 1.25rem;
+    border-top: 0.0625rem solid var(--border-subtle);
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    text-align: center;
 }
